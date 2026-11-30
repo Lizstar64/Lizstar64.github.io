@@ -132,7 +132,7 @@ Someone planted a firework bomb on the shuttle, they dangerously go and blow it 
 ....Not for me. Risa woulda been better. At least we get Una singing Total Eclipse of the Heart in an alien language.
 
 
-**A Case of Chiaroscuro ** - SNW
+**A Case of Chiaroscuro** - SNW
 6.5/10
 
 <img src="https://imgur.com/2TgS9dt.png" alt="trek">
