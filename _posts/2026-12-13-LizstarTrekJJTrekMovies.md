@@ -9,7 +9,7 @@ tags: [Star Trek, JJTrek, Movies, Reviews]
 
 Every Sunday my Twitch subs and I watch Star Trek in my Discord. Here are my reviews and thoughts on each of the episodes as I see it. If you're curious about a nerd's views on Star Trek episodes, please read on, I go quite in depth with some of these episodes! I've watched some Star Trek before but not all of it!
 
-Note: This isn't complete yet! We're watching the first one for now. We'll watch the others after a few Enterprise seasons.
+Note: This is now complete! We watched the first two a while ago, then watched Beyond tonight as the final bright spot in the series cause if we JUST watched Section 31 tonight I was gonna cry.
 
 ---
 
@@ -222,3 +222,88 @@ Kirk is brought back. Okay so, this movie A) cures death B) allows you to telepo
 Khan is frozen and put in The Indiana Jones room. Chrimminy. We then get a voice over with a speech by Kirk, who SHOULD be court martial'd for getting millions killed in Sanfran. Enterprise is recommissioned and fixed up and we're all good. Oh hey, Marcus joined the crew! (she will not be back in the sequel). Kirk says Punch It, Chewie, and then the movie ends.
 
 Wow this movie was bad. While 09 was at least kind of entertaining despite being incompetent, this isn't even that. God, it gave me a fucking migraine, it's SO FLASHY. Look, I know making fun of this movie and saying it's bad, the worst Trek movie ever and a straight up terrible movie, is VERY common. Almost cliche. But it is, in fact, that bad. Do not watch this. Thankfully, every single thing in this movie can be ignored if you watch Beyond! Which is actually okay compared to this. So, y'know.
+
+
+
+**Star Trek: Beyond** - 8/10
+
+<img src="https://imgur.com/sHWIabf.png" alt="trek">
+
+Alright, so in meat space it's been about 8 months since we watched the other JJVerse movies, and this is the final one. In fact, it's the final Trek thing for LizstarTrek! I have seen, and reviewed, every other show and movie. This is the final thing. To be fair, I've seen it before, so my ACTUAL last thing I hadn't seen was Section 31. Joy.
+
+But this is the final movie, and it was chosen for the explicit reason that we all have positive emotional memories about it, remembering it as a bright spot and pretty fun movie, even if it wasn't amazing. But does it hold up? Are we ending Trek on a good note? Well considering how JJ Abrahms has nothing to do with this movie in any way, signs are good! He was ruining Star Wars by this point!
+
+We start with Kirk trying to foster peace between some aliens. And then he's attacked by them, and they're weird little cat sized monsters. Kirk is having a bad time. He's kinda depressed and burned out. Jim, what did you think this mission was about? I mean he IS still supposed to be a cadet but he got jumped into being a captain so like, I can give him some lenience I guess. He literally says things are feeling "episodic". Get it?
+
+They show up at a space station. We also see that Uhura and Spock have broken up. Oh yeah, that was a thing, remember? We also see that Sulu is gay. Apparently this annoyed Takei, which is funny. Spock ALSO recieves a message that he is dead. Well thanks for reminding me >:(
+
+<img src="https://imgur.com/twMkZdG.png" alt="trek">
+
+We get some plot! An alien vessel is asking for help, as there was issues in a nebula. The Enterprise is being sent to help, but Kirk wants to quit first. He's like "Make Spock do this he'd be better" and they say "no, do one more mission". Well we know how this is going to go, right? Kirk is going to be revitalized by this mission, simple story concept, but that doesn't make it bad.
+
+They make it to the place the alien needs help, and are attacked by a swarm of bombs that fly around and instantly fuck them up. They're boarded by some aliens who fuck shit up too. Things are going very, VERY poorly. Some main enemy guy grabs Kirk and seems to recognize him. Scotty rigs something up and they manage to fly back to the nebula, WITHOUT NACELLES, but Scotty can't work miracles THAT well, and the Enterprise is doomed anyway. We see a lot of people die. Like, a LOT of people. But hey, it's their Trek 3 so we've gotta have the Enterprise die, right? That's really the only thing this has in common with Trek 3, but considering their take on Trek 2, maybe thats a good thing. 
+
+Most of the crew are abducted, the rest flee to a nearby planet. They really try to make this a big dramatic thing, but since I didn't really love that Enterprise anyway, it's not like Trek 3 or Generations or anything. They also spoilered this in the trailer, so y'know.
+
+<img src="https://imgur.com/ebkPVRv.png" alt="trek">
+
+We learn that the alien who brought them here was captured by the evil alien guy, who sent her out to drag the Enterprise here specifically. She was doing this to protect her crew, so Kirk is pissed, but can't really blame her.
+
+The bad guy's name is Krall. And he's played by Edris Elba. It feels like a bit of a waste of your Edris Elba to shove him in a latex mask.
+
+We've got a few different situations going on. Uhura is captured by Krall. Spock is injured and Bones is trying to save him, with lots of pretty well written banter. God, it's like the writer of this actually had seen Star Trek before!!! I wonder who that writer was anyway? Kirk is with Chekov and the alien who betrayed them trying to get to the saucer. And Scotty is saved by a hot sexy alien who kicks ass. Man, first Scotty somehow makes a ship move without nacelles and then manages to make the moves on a sexy alien babe? Whoevers writing this really likes Scotty!
+
+Okay yes, Simon Pegg wrote this. He was the only person other than Karl Urban that I thought knew exactly what they were doing this entire time, and unlike Karl Urban, Pegg actually knows and loves Trek. I think Karl Urban is just good at playing a crotchety asshole, and he's good in everything he's in.
+
+I do like that everyone is getting a chance to do something! And it's like, things they themselves are good at! Uhura does communications stuff, Sulu is leading a prison escape. Chekov gets to back up Kirk when the alien betrays them AGAIN.
+
+<img src="https://imgur.com/XMjIgJA.png" alt="trek">
+
+Krall tricked them into sending a distress signal to a spot in the nebula so they'd be stranded, and so he could attack the space station. Why? Cause fuck em I guess. He also sucks out the life force of some red shirts. Man, a lot of people are dying today huh?
+
+Spock confides in Bones that he intends to retire from Starfleet. Oh no. So if he retires, and if Kirk retires... congrats, Bones, you're the new captain. God, that's Bones' fucking nightmare.
+
+The hot alien is Jaylah, and she listens to Public Enemy on the regs. I fucking love her, do you think she's single? Jaylah is holed up in an old Starfleet ship that somehow crashed her years ago. The first warp 4 capable ship, the Franklin. So it's an old junker but that's pretty cool. Kirk and Chekov meet back up with Scotty, and find where McCoy and Spock are, then teleport them to them using the teleporter. It's an old scary teleporter and Bones is NOT HAPPY.
+
+Krall gets the thing he wants because one of the prisoners was hiding it in her headcrab head. And he threatens to kill people until they say where it is. It's some kinda weird weapon item thing that he intends to use. He then uses the device to kill this ensign violently, it rips her apart at a molecular level. Jesus christ.
+
+lmao "We can find Uhura as she has a necklace I gave her, and it has a trace mineral that gives off small harmless radiation." "You gave your girlfriend a tracking device?" ".......That was not my intention."
+
+They plan an attack on Krall's base to save everyone and stop him. Jaylah doesn't want to join but Scotty convinces her, and we get a badass attack on the base. This movie is just well concepted, compared to the other shit I've watched recently. Like, it sets shit up and then it comes back later. The ensign's weird crab head? Uhura's necklace? Jaylah's cool hologram tech? All of this is set up in like a joke or a small minor scene and then is used to cool effect later. Like, hell yeah. Shit doesn't just come up randomly, of it is built up, it's not obvious and it's satisfying when it's used in different ways later. 
+
+They save everyone, but Krall leaves to attack the starbase from the start. They need to get the Franklin up in the air. It's not really... meant to do that, they're built to launch from space. But surely this'll be fine. 
+
+
+<img src="https://imgur.com/1DAovEf.png" alt="trek">
+
+They use a cliff kinda like a runway and sling themselves into orbit. It's cool. 
+
+<img src="https://imgur.com/XUEw9Ok.png" alt="trek">
+
+They determine VHF radio will break the enemy ship's ability to community and attack like a swarm. But how can they send out a loud, obnoxious radio frequency? Hey, remember what I JUST said about calling back to inocuous shit from earlier in the movie?
+
+<img src="https://imgur.com/K20vT8z.png" alt="trek">
+
+This is very stupid, but it's also the thing I remember most from this movie. It has very big Guardians of the Galaxy energy. They blast some Beastie Boys as they basically surf the exploding swarm. It is dumb but cool as hell. They also call it "classical music" which is funny, though I don't think we're ever going to refer to things past rock n' roll as "classical", it'll get some other moniker probably.
+
+Krall escapes, and they need to learn more about him so they look and discover the obvious twist
+
+<img src="https://imgur.com/FKSXqlY.png" alt="trek">
+
+Krall is the captain of the Franklin, who crashed there years ago and started using tech left on the planet that prolongs life but drives you fucking nuts. It mutates you and can change your appearance, which he used to escape attention as they all crash onto the station.
+
+Krall TRIES to justify his reasonings that all of this peace and federation stuff makes them WEAK. It's nonsense, but also he's insane. We then get a big exciting battle between them near the station's gravity core, which causes them to fly around randomly. 
+
+"Better to die saving lives than live taking them. That's what I was born into." - Kirk. Pretty good line. And I agree, Kirk.
+
+Kirk vents the weapon and Krall into space, and then is caught by Spock and Bones before he falls into space too. "What would I do without you Spock?" as Spock is like "oh I'm leaving soon. Hmm."
+
+Kirk, of course, realizes he should still stay here. "Vice admirals don't fly, do they? Well no offense ma'am, but where's the fun in that?" As Spock gets over his OWN nonsense.
+
+<img src="https://imgur.com/MCUEIWR.png" alt="trek">
+
+Hey I remember those guys.
+
+Kirk gets a birthday party thrown for him, and everyone shows up. Jaylah joins Starfleet too, yay! :D
+
+And EVERYONE gets to do the intro at the end. That's good.
