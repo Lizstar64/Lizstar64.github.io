@@ -162,6 +162,11 @@ I'mma codify something.
 4) ANGY KIRK. AVOID AT ALL COSTS.
 
 
+**Wolf in the Fold** - TOS
+5.5/10
+
+Not bad. The fact that the murderer was the dude who played Piglet, and sounds just like him, is hilarious to me. Especially when he began cackling. Ending was weird and jarring, the tone shift was odd. Also "women are easily scared".
+
 **The Gamesters of Triskellion** - TOS
 2/10
 
